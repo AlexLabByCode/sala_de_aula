@@ -53,7 +53,7 @@ def calcular_distancia(x1,y1,x2,y2):
 
 if __name__ == '__main__':
 
-    print("\n=> EXERCICIOS <======================================\n")
+    print("\n=> EXERCICIOS <========================================")
     saudacao = formatar_saudacao("Alice", "Porto Alegre")
     print(f"1 = {saudacao}")
     perimetro = calcular_perimetro(altura=10, largura=5)
@@ -77,7 +77,6 @@ if __name__ == '__main__':
     print("=======================================================")
 
 
-
 import math
 #from math import sqrt
 x = math.sqrt(25)
@@ -87,6 +86,9 @@ numero_str = "15"
 numero_int = int(numero_str)
 print(numero_int)
 
+int = 10
+conversao_float = float(int)
+print(conversao_float)
 
 
 
