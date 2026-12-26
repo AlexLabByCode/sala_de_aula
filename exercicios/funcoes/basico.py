@@ -74,4 +74,16 @@ if __name__ == '__main__':
     print(f"9 = Empréstimo: R$ {capital:.2f} | Parcela Mensal: R$ {parcela:.2f} | Total: R$ {total:.2f}")
     distancia = calcular_distancia(1,2,4,6)
     print(f"10 = {distancia}")    
-    print("\n=====================================================")
+    print("=======================================================")
+
+
+
+import math
+#from math import sqrt
+x = math.sqrt(25)
+print(x)
+
+
+numero_str = "15"
+numero_int = int(numero_str)
+print(numero_int)
